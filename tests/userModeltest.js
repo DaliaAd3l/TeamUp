@@ -1,9 +1,10 @@
+require('dotenv').config(); 
 const mongoose = require('mongoose');
 // FIX 1: The path should match your file in the canvas: 'src/users.js'
 const User = require('../src/models/User.js'); 
 
 // !!! IMPORTANT: Replace this with your full connection string
-const MONGO_URI = "mongodb+srv://ndrgyj_db_user:WlqHcqWTIt6jBMYB@teamup-db.texnweu.mongodb.net/teamup_db?appName=TeamUP-db";
+const MONGO_URI = process.env.MONGO_URI;
 
 
 // Test function
